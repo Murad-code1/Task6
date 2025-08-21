@@ -1,0 +1,421 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --bg: #0f1320;
+  --bg-2: #141a2a;
+  --card: #1b2236cc;
+  --card-solid: #1b2236;
+  --text: #e9ecf5;
+  --muted: #b8c0d9;
+  --brand: #6aa1ff;
+  --brand-2: #4d79ff;
+  --accent: #22c55e;
+  --danger: #ef4444;
+  --ring: #93c5fd;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f4f6fb;
+    --bg-2: #e9eef9;
+    --card: #ffffffcc;
+    --card-solid: #ffffff;
+    --text: #0f1220;
+    --muted: #4b5568;
+    --brand: #4d79ff;
+    --brand-2: #3b5be0;
+    --ring: #4d79ff;
+    --shadow: 0 10px 20px rgba(24, 39, 75, .15);
+  }
+}
+
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(77, 121, 255, .25), transparent 60%),
+    radial-gradient(1000px 600px at 110% -20%, rgba(34, 197, 94, .18), transparent 60%),
+    linear-gradient(to bottom, var(--bg), var(--bg-2));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: saturate(120%) blur(8px);
+  background: linear-gradient(180deg, rgba(20, 26, 42, .85), rgba(20, 26, 42, .65));
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  padding: 18px 16px 12px;
+  box-shadow: var(--shadow);
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: clamp(22px, 2.5vw, 30px);
+  letter-spacing: .3px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+
+main {
+  max-width: 1200px;
+  margin: 18px auto 60px;
+  padding: 0 16px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #1b2236;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar ul li a:hover {
+  color: #6aa1ff;
+}
+
+
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto 6px;
+}
+
+.filters select {
+
+  appearance: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  background: linear-gradient(180deg, var(--card), rgba(255, 255, 255, .06));
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: border .2s, box-shadow .2s, transform .05s;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 13px) calc(50% + 2px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+
+.filters select option {
+  background: #000;
+  color: #fff;
+}
+
+.filters select:hover {
+  border-color: rgba(147, 197, 253, .6)
+}
+
+.filters select:focus {
+  border-color: var(--ring);
+  box-shadow: 0 0 0 4px rgba(77, 121, 255, .25);
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 22px;
+}
+
+@media (max-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(9, 1fr)
+  }
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(6, 1fr)
+  }
+}
+
+@media (max-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr)
+  }
+}
+
+.product-card {
+  grid-column: span 3;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: linear-gradient(180deg, var(--card), rgba(255, 255, 255, .04));
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .product-card {
+    grid-column: span 6
+  }
+}
+
+@media (max-width: 640px) {
+  .product-card {
+    grid-column: span 4
+  }
+}
+
+.product-card::after {
+  content: '';
+  position: absolute;
+  inset: -30% -30% auto -30%;
+  height: 60%;
+  background: radial-gradient(500px 200px at 20% 0%, rgba(255, 255, 255, .12), transparent 60%);
+  pointer-events: none;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .45);
+  border-color: rgba(147, 197, 253, .45);
+}
+
+
+.product-card img {
+  width: 100%;
+  height: 260px;         
+  object-fit: cover;     
+  border-radius: 14px;
+  background: #0b0f1a;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.06);
+}
+
+
+
+h3 {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+
+.product-card .price {
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: .2px;
+  font-size: 17px;
+}
+
+.product-card p:last-child:is(:not(.actions)) {
+  margin-top: 2px;
+}
+
+
+button {
+  appearance: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  font-weight: 700;
+  padding: 10px 14px;
+  transition: transform .06s ease, box-shadow .18s ease, background .18s ease, color .18s ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+  outline: none;
+}
+
+button:active {
+  transform: translateY(1px)
+}
+
+button.detail {
+  background: linear-gradient(180deg, var(--brand), var(--brand-2));
+  color: #fff;
+}
+
+button.detail:hover {
+  filter: brightness(1.04)
+}
+
+button.detail:focus {
+  box-shadow: 0 0 0 4px rgba(77, 121, 255, .35)
+}
+
+button.delete {
+  background: linear-gradient(180deg, #ff6b6b, var(--danger));
+  color: #fff;
+}
+
+button.delete:hover {
+  filter: brightness(1.04)
+}
+
+button.delete:focus {
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, .35)
+}
+
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(5, 8, 16, .6);
+  backdrop-filter: blur(6px);
+}
+
+.hidden {
+  display: none
+}
+
+.modal-content {
+  width: min(680px, 92vw);
+  background: linear-gradient(180deg, var(--card-solid), rgba(255, 255, 255, .04));
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 18px;
+  padding: 24px 20px 20px;
+  box-shadow: var(--shadow);
+  animation: pop .18s ease;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(.98)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1)
+  }
+}
+
+#closeDetail {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .12);
+  transition: background .2s, transform .06s;
+}
+
+#closeDetail:hover {
+  background: rgba(255, 255, 255, .12)
+}
+
+#closeDetail:active {
+  transform: translateY(1px)
+}
+
+
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(147, 197, 253, .35) !important;
+  border-color: var(--ring) !important;
+}
+
+@media (max-width: 520px) {
+  header {
+    padding: 14px 12px 10px
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  button {
+    width: 100%
+  }
+}
+
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(150, 170, 210, .6) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(147, 197, 253, .9), rgba(99, 102, 241, .8));
+  border-radius: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent
+}

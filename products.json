@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "Nike Air Shoes",
+    "brand": "Nike",
+    "price": 120,
+    "category": "Shoes",
+    "color": "White",
+    "image": "images/nike.avif",
+    "description": "Comfortable white Nike Air shoes, perfect for daily wear."
+  },
+  {
+    "id": 2,
+    "title": "Adidas Running Shoes",
+    "brand": "Adidas",
+    "price": 99,
+    "category": "Shoes",
+    "color": "Black",
+    "image": "images/adidas.avif",
+    "description": "Durable Adidas running shoes for sports and training."
+  },
+  {
+    "id": 3,
+    "title": "Puma Sneakers",
+    "brand": "Puma",
+    "price": 89,
+    "category": "Shoes",
+    "color": "Red",
+    "image": "images/Puma.avif",
+    "description": "Stylish Puma sneakers with a trendy red design."
+  },
+  {
+    "id": 4,
+    "title": "Casual T-Shirt",
+    "brand": "Zara",
+    "price": 25,
+    "category": "Clothing",
+    "color": "White",
+    "image": "images/Zara.webp",
+    "description": "Soft cotton casual T-shirt."
+  },
+  {
+    "id": 5,
+    "title": "Formal Shirt",
+    "brand": "Mango",
+    "price": 40,
+    "category": "Clothing",
+    "color": "Blue",
+    "image": "images/Mango.avif",
+    "description": "Elegant blue shirt, great for work."
+  },
+  {
+    "id": 6,
+    "title": "Leather Jacket",
+    "brand": "LC Waikiki",
+    "price": 110,
+    "category": "Clothing",
+    "color": "Black",
+    "image": "images/Lc.webp",
+    "description": "Stylish black leather jacket."
+  },
+  {
+    "id": 7,
+    "title": "Smart Watch",
+    "brand": "Apple",
+    "price": 350,
+    "category": "Electronics",
+    "color": "Black",
+    "image": "images/Apple.jpg",
+    "description": "Apple watch with fitness and health tracking."
+  },
+  {
+    "id": 8,
+    "title": "Laptop",
+    "brand": "Dell",
+    "price": 899,
+    "category": "Electronics",
+    "color": "Silver",
+    "image": "images/Dell.avif",
+    "description": "Dell high-performance laptop."
+  },
+  {
+    "id": 9,
+    "title": "Wireless Earbuds",
+    "brand": "Samsung",
+    "price": 150,
+    "category": "Electronics",
+    "color": "White",
+    "image": "images/Wire.jpg",
+    "description": "Samsung wireless earbuds with noise canceling."
+  },
+  {
+    "id": 10,
+    "title": "Backpack",
+    "brand": "Nike",
+    "price": 60,
+    "category": "Bags",
+    "color": "Blue",
+    "image": "images/Backpack.avif",
+    "description": "Durable Nike backpack."
+  },
+  {
+    "id": 11,
+    "title": "Handbag",
+    "brand": "Gucci",
+    "price": 450,
+    "category": "Bags",
+    "color": "Black",
+    "image": "images/bag.jpeg",
+    "description": "Elegant black Gucci handbag."
+  },
+  {
+    "id": 12,
+    "title": "Sunglasses",
+    "brand": "RayBan",
+    "price": 120,
+    "category": "Accessories",
+    "color": "Black",
+    "image": "images/Sun.avif",
+    "description": "Classic RayBan black sunglasses."
+  },
+  {
+    "id": 13,
+    "title": "Sports Cap",
+    "brand": "Nike",
+    "price": 25,
+    "category": "Accessories",
+    "color": "White",
+    "image": "images/Cap.avif",
+    "description": "White Nike cap."
+  },
+  {
+    "id": 14,
+    "title": "Running Shorts",
+    "brand": "Adidas",
+    "price": 30,
+    "category": "Clothing",
+    "color": "Black",
+    "image": "images/Short.avif",
+    "description": "Comfortable Adidas running shorts."
+  },
+  {
+    "id": 15,
+    "title": "Winter Coat",
+    "brand": "Columbia",
+    "price": 180,
+    "category": "Clothing",
+    "color": "Blue",
+    "image": "images/Coat.webp",
+    "description": "Warm blue Columbia winter coat."
+  },
+  {
+    "id": 16,
+    "title": "Gaming Mouse",
+    "brand": "Logitech",
+    "price": 70,
+    "category": "Electronics",
+    "color": "Black",
+    "image": "images/Gamemouse.webp",
+    "description": "High precision gaming mouse."
+  },
+  {
+    "id": 17,
+    "title": "Keyboard",
+    "brand": "Razer",
+    "price": 120,
+    "category": "Electronics",
+    "color": "Black",
+    "image": "images/Keyboard.jpg",
+    "description": "RGB mechanical keyboard."
+  },
+  {
+    "id": 18,
+    "title": "Water Bottle",
+    "brand": "Adidas",
+    "price": 15,
+    "category": "Accessories",
+    "color": "Red",
+    "image": "images/water.jpeg",
+    "description": "Durable Adidas sports water bottle."
+  },
+  {
+    "id": 19,
+    "title": "Fitness Gloves",
+    "brand": "Nike",
+    "price": 25,
+    "category": "Accessories",
+    "color": "Black",
+    "image": "images/Gloves.jpg",
+    "description": "Nike gloves for gym."
+  },
+  {
+    "id": 20,
+    "title": "Powerbank",
+    "brand": "Xiaomi",
+    "price": 45,
+    "category": "Electronics",
+    "color": "White",
+    "image": "images/Powes.jpg",
+    "description": "Xiaomi 20000mAh powerbank."
+  },
+  {
+    "id": 21,
+    "title": "Casual Dress",
+    "brand": "Zara",
+    "price": 70,
+    "category": "Clothing",
+    "color": "Red",
+    "image": "images/Dres.jpeg",
+    "description": "Red casual summer dress."
+  },
+  {
+    "id": 22,
+    "title": "Sneakers",
+    "brand": "Converse",
+    "price": 80,
+    "category": "Shoes",
+    "color": "White",
+    "image": "images/Sneakers.webp",
+    "description": "Classic Converse white sneakers."
+  },
+  {
+    "id": 23,
+    "title": "Travel Bag",
+    "brand": "Samsonite",
+    "price": 150,
+    "category": "Bags",
+    "color": "Black",
+    "image": "images/Tbag.jpeg",
+    "description": "Large Samsonite black travel bag."
+  },
+  {
+    "id": 24,
+    "title": "Wireless Headphones",
+    "brand": "Sony",
+    "price": 200,
+    "category": "Electronics",
+    "color": "Black",
+    "image": "images/Headphone.jpg",
+    "description": "Sony noise-canceling headphones."
+  },
+  {
+    "id": 25,
+    "title": "Leather Wallet",
+    "brand": "Fossil",
+    "price": 60,
+    "category": "Accessories",
+    "color": "Brown",
+    "image": "images/wallet.webp",
+    "description": "Classic Fossil brown leather wallet."
+  }
+]
